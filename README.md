@@ -36,6 +36,10 @@
 
 Slim Chat is a small chat API written in PHP on the Slim 3 framework, as an assignment in 2021. It exposes two POST endpoints, one for sending a message between two users and one for listing a user's messages, backed by a SQLite database through PDO. The database file ships with the repository.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/Slim-Chat-App/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/Slim-Chat-App" alt="Avatars of the people who contributed to Slim Chat"></a>
+</p>
+
 ---
 
 ## Why Slim Chat
