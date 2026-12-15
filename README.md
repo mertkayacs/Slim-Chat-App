@@ -42,6 +42,14 @@ Slim Chat is a small chat API written in PHP on the Slim 3 framework, as an assi
 
 ---
 
+## Sponsors
+
+Want to support us? For sponsorship inquiries: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Slim-Chat-App)**
+
+We need your support to share this work with the world.
+
+<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Slim-Chat-App"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-en.svg" alt="Your logo here" width="240" height="80"></a>
+
 ## Why Slim Chat
 
 The API keeps the surface small.
@@ -175,3 +183,7 @@ If Slim Chat is useful to you, a ⭐ helps other people find it.
 [MIT License](LICENSE). Photos behind the screenshots are credited in [docs/assets/readme/CREDITS.md](docs/assets/readme/CREDITS.md).
 
 [![views](https://hits.sh/github.com/mertkayacs/Slim-Chat-App.svg?view=today-total&style=flat-square&label=views&color=0F6B66&labelColor=1E2A38)](https://github.com/mertkayacs/Slim-Chat-App)
+
+---
+
+<sub>Like this project? [Become a sponsor](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Slim-Chat-App) and see your company or product here.</sub>
